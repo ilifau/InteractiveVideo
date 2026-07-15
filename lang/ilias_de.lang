@@ -321,3 +321,6 @@ source_has_to_be#:#Sie müssen eine Video Quelle auswählen.
 delete#:#Löschen
 enter_videos_source#:#Sie müssen ein Video für die Videoquelle eingeben.
 select_video_file#:#Die Einstellungen konnten nicht gespeichert werden. Bitte wählen Sie zunächst ein Video aus.
+youtube_consent_title#:#Externes Video von YouTube
+youtube_consent_text#:#Dieses Video wird von YouTube (Google) eingebettet. Wenn Sie zustimmen, wird eine Verbindung zu den Servern von YouTube hergestellt und es können personenbezogene Daten (z. B. Ihre IP-Adresse) an Google übertragen sowie Cookies gesetzt werden. Ihre Zustimmung wird in diesem Browser gespeichert und gilt für alle YouTube-Videos, bis Sie sie zurücknehmen.
+youtube_consent_button#:#YouTube-Video laden
